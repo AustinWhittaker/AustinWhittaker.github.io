@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Austin Whittaker AW Northmark monogram">
+  <g transform="matrix(0.139130 0 0 0.139130 -22.956522 -22.956522)" fill="#103E4A" class="northmark-ink">
+    <path class="northmark-ring" d="M869 268 A445 445 0 1 0 968 356" fill="none" stroke="#103E4A" stroke-width="20"/>
+    <path class="northmark-a" fill-rule="evenodd" d="M256 769 C273 766 287 756 299 731 L415 450 H457 L577 724 C589 751 603 765 627 769 V777 H465 V769 C499 761 504 746 495 721 L473 664 H355 L337 712 C328 740 332 756 370 769 V777 H256 Z M411 523 L368 637 H461 Z"/>
+    <path class="northmark-w" d="M498 450 H644 V456 C611 465 614 480 624 511 L687 670 L740 530 L728 496 C721 475 712 463 698 456 V450 H828 V456 C806 463 801 478 810 503 L870 670 L925 512 C936 479 925 466 898 456 V450 H992 V456 C974 463 968 482 958 506 L869 777 H827 L754 576 L682 777 H651 L541 509 C530 479 517 463 498 456 Z"/>
+    <path class="northmark-tide" d="M369 873 Q626 804 883 873 Q626 834 369 873 Z M494 916 Q626 873 758 916 Q626 896 494 916 Z"/>
+  </g>
+  <path class="northmark-arrow" transform="matrix(0.139130 0 0 0.139130 -22.956522 -22.956522)" fill="#F49A5B" d="M860 306 L992 231 L929 365 L904 326 Z"/>
+</svg>

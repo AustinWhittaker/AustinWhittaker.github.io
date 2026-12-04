@@ -5,6 +5,26 @@ repository. It contains a plain static `index.html`, its referenced `assets/`, a
 an empty `.nojekyll` file. No application build or dependency installation is needed.
 Creating this package does not change the GitHub repository or the live site.
 
+## Update the portfolio that is already live
+
+Use the same checkout and publishing location that worked for your first deployment.
+Extract this ZIP and copy its contents into that checkout, replacing `index.html`
+and merging/replacing the supplied `assets/`. Keep the repository's `.git` folder.
+There is no need to run `git init`, clone again, or change the publishing settings.
+
+From your existing Windows Command Prompt checkout:
+
+```bat
+cd /d C:\Users\Austi\OneDrive\Documents\AustinWhittakerPortfolio\AustinWhittaker.github.io
+git add -- index.html assets .nojekyll DEPLOY_TO_GITHUB.md
+git commit -m "Reorganize Tidal Atlas portfolio"
+git push origin main
+```
+
+Review `git diff --cached --stat` before committing if you want to confirm the files.
+The updated page has the capital AW logo, an island project selector, About Me,
+six closed project write-ups, publications, and four unique Dean's List letters.
+
 ## Check the existing publishing source
 
 Open the existing repository's **Settings > Pages > Build and deployment**.
